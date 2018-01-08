@@ -11,5 +11,5 @@
 
 ### Helpers / Utilities
 * [Classes](Classes)
-* [Functions](Functions)
 * [Mixins](Mixins)
+* [Functions](Functions)
