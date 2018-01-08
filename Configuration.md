@@ -110,26 +110,7 @@ $type-header-sizes: (
       font-size: 32px,
       margin-bottom: 20px,
     ),
-    h2: (
-      font-size: 28px,
-      margin-bottom: 18px,
-    ),
-    h3: (
-      font-size: 24px,
-      margin-bottom: $global-space,
-    ),
-    h4: (
-      font-size: 20px,
-      margin-bottom: 14px,
-    ),
-    h5: (
-      font-size: 18px,
-      margin-bottom: 12px,
-    ),
-    h6: (
-      font-size: $global-font-size,
-      margin-bottom: 10px,
-    ),
+    // => also includes h2-h6
   ),
 	
   // => also includes `medium` and `large` breakpoints
