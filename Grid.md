@@ -149,7 +149,7 @@ It was common in the past to offset grids with left and right margin. With flex,
 
 ```html
 <div class=“grid”>
-  <div class=“row collapsed”>
+  <div class=“row”>
 
     <div class=“xsmall-order-2 large-order-1 columns”>
       <p>I’m last when small, first when large!</p>
@@ -166,7 +166,7 @@ But you can also use offset if you need to break out of the grid for some reason
 
 ```html
 <div class=“grid”>
-  <div class=“row collapsed”>
+  <div class=“row”>
 
     <div class=“xsmall-offset-6 large-offset-0 columns”>
       <p>I’m last when small, first when large!</p>
