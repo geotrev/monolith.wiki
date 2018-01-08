@@ -65,9 +65,9 @@ This is the core of Monolith's grid classes generator. It takes a single argumen
 
 Used in many parts of Monolith, these simply generate various breakpoint `@media` queries. There are three options for media queries: 
 
-`breakpoint-up`: Affects styles wider than a given size.
-`breakpoint-down`: Affects styles narrower than a given size. 
-`breakpoint-between`: Affects styles between two sizes.
+* `breakpoint-up`: Affects styles wider than a given size.
+* `breakpoint-down`: Affects styles narrower than a given size. 
+* `breakpoint-between`: Affects styles between two sizes.
 
 ```sass
 @mixin breakpoint-up($size) { ... }
