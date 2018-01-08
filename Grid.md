@@ -4,7 +4,7 @@ Monolith’s grid is very similar to other CSS grids you’ve probably seen/used
 
 As noted on the configuration article, your grid has some presets for breakpoints, as well as two things called “sections” and “widths”. 
 
-Widths are exactly what they sound like: declaring a grid with a `.narrow` class will give you a grid narrower than the default. 
+Widths are exactly what they sound like: declaring a grid with a `.narrow` class will give you a grid horizontally narrower than the default. 
 
 ```html
 <div class=“small grid”>
@@ -18,7 +18,9 @@ Widths are exactly what they sound like: declaring a grid with a `.narrow` class
 </div>
 ```
 
-Sections to the same, but width top and bottom padding. This can be helpful for creating sections with colored backgrounds.
+### Grid Sections
+
+Sections do the same, but add top and bottom padding. This can be helpful for creating sections with colored backgrounds.
 
 ```html
 <div class=“grid”>
@@ -49,38 +51,7 @@ Declare a one row, one column grid:
 </div>
 ```
 
-If you add columns, they stack next to each other equally spaced apart:
-
-```html
-<div class=“grid”>
-  <div class=“row”>
-    <div class=“column”>
-      <p>First column</p>
-    </div>
-    <div class=“column”>
-      <p>Second column</p>
-    </div>
-  </div>
-</div>
-```
-
-Create some breakpoints in your grid, because you like things to work on mobile devices:
-
-```html
-<div class=“grid”>
-  <div class=“row”>
-    <div class=“xsmall-12 large-3 columns”>
-      <p>First column</p>
-    </div>
-    <div class=“xsmall-12 large-7 columns”>
-      <p>Second column</p>
-    </div>
-    <div class=“xsmall-12 large-2 columns”>
-      <p>Third column</p>
-    </div>
-  </div>
-</div>
-```
+### Multiple Rows
 
 You can also add more rows within your columns without fear. This is great for if you need a `.grid` as your page layout wrapper, then you can add more `.row`s and `.columns`:
 
@@ -111,6 +82,45 @@ You can also add more rows within your columns without fear. This is great for i
 </div>
 ```
 
+### Multiple Columns
+
+If you add columns, they stack next to each other equally spaced apart:
+
+```html
+<div class=“grid”>
+  <div class=“row”>
+    <div class=“column”>
+      <p>First column</p>
+    </div>
+    <div class=“column”>
+      <p>Second column</p>
+    </div>
+  </div>
+</div>
+```
+
+### Breakpoints
+
+Create some breakpoints in your grid, because you like things to work on mobile devices:
+
+```html
+<div class=“grid”>
+  <div class=“row”>
+    <div class=“xsmall-12 large-3 columns”>
+      <p>First column</p>
+    </div>
+    <div class=“xsmall-12 large-7 columns”>
+      <p>Second column</p>
+    </div>
+    <div class=“xsmall-12 large-2 columns”>
+      <p>Third column</p>
+    </div>
+  </div>
+</div>
+```
+
+### Collapse Column Gutter
+
 Don’t want padding on your columns? You can remove it with `.collapsed`:
 
 ```html
@@ -123,7 +133,7 @@ Don’t want padding on your columns? You can remove it with `.collapsed`:
 </div>
 ```
 
-You can add this to a `.row` if you want _all_ columns in the containing `div` to have no padding:
+You can add `.collapsed` to a `.row` if you want _all_ columns in the containing `<div>` to have no padding:
 
 ```html
 <div class=“grid”>
@@ -143,7 +153,7 @@ You can add this to a `.row` if you want _all_ columns in the containing `div` t
 </div>
 ```
 
-### Order
+### Column Order / Offset
 
 It was common in the past to offset grids with left and right margin. With flex, you no longer really need that:
 
