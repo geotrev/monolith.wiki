@@ -1,15 +1,15 @@
 ### Getting Started
-* [Ethos]()
+* [Ethos](Ethos)
 * [Download & Install]()
-* [Configuration]()
+* [Configuration](Configuration)
 
 ### Components
-* [Grid]()
-* [Typography]()
-* [Buttons]()
-* [Forms]()
+* [Grid](Grid)
+* [Typography](Typography)
+* [Buttons](Buttons)
+* [Forms](Forms)
 
 ### Helpers / Utilities
-* [Classes]()
-* [Functions]()
-* [Mixins]()
+* [Classes](Classes)
+* [Functions](Functions)
+* [Mixins](Mixins)
