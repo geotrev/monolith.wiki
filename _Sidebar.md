@@ -4,7 +4,7 @@
 * [Configuration]()
 
 ### Components
-[Grid]* ()
+* [Grid]()
 * [Typography]()
 * [Buttons]()
 * [Forms]()
