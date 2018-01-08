@@ -26,6 +26,7 @@ Now you can import `monolith.scss` as if it were any other stylesheet:
 You can also add the compiled CSS to your project (much like you would with Bootstrap or Foundation) by downloading it and adding it to your layouts:
 
 [Download CSS (version 1.2.0)](…)
+
 NOTE: Monolith will have all styles set to its defaults in the compiled CSS. You can simply override them by adding styles after Monolith in the source order, if you need to.
 
 ```html
