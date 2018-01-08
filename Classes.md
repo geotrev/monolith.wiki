@@ -2,22 +2,21 @@ Along with Monolith’s component core includes several helper classes for handl
 
 ### Typography
 
-`.has-sans-font`: Sets the container’s font family to your global-set sans-serif.
-`.has-serif-font`: Sets the container’s font family to your global-set serif.
-`.has-center-text`: Sets the container and its children to have `text-align: center`.
-`.has-left-text`:
-`.has-right-text`:
+* `.has-sans-font`: Sets the container’s font family to your global sans-serif.
+* `.has-serif-font`: Sets the container’s font family to your global serif font.
+* `.has-center-text`: Sets the container and its children to have `text-align: center`.
+* `.has-left-text`: Sets the container and its children to have `text-align: left;`.
+* `.has-right-text`: Sets the container and its children to have `text-align: right;`.
 
 ### Display
 
-`.is-block`: 
-`.is-flex`: 
-`.is-not-displayed`: 
+* `.is-block`: Sets the element to `display: block;`.
+* `.is-flex`: Sets the element to `display: flex;`.
+* `.is-not-displayed`: Sets the element to `display: none;`.
 
 ### A11y (accessibility / screen readers)
 
-`.is-visually-hidden`: General-use class to complete hide an element, visually, but leave it accessible to screen readers.
-
-`.is-visually-hidden-focusable`: Extends `.is-visually-hidden` to allow keyboard focus.
+* `.is-visually-hidden`: General-use class to complete hide an element, visually, but leave it accessible to screen readers.
+* `.is-visually-hidden-focusable`: Extends `.is-visually-hidden` to allow keyboard focus.
 
 [Next: Helper Mixins =>](Mixins)
