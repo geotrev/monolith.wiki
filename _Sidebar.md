@@ -1,5 +1,5 @@
 ### Getting Started
-* [Home](Home)
+* [Ethos](Home)
 * [Download & Install](Download-&-Install)
 * [Configuration](Configuration)
 
