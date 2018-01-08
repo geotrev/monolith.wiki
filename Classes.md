@@ -20,4 +20,4 @@ Along with Monolith’s component core includes several helper classes for handl
 
 `.is-visually-hidden-focusable`: Extends `.is-visually-hidden` to allow keyboard focus.
 
-[Next: Helper Mixins =>](…)
+[Next: Helper Mixins =>](Mixins)
