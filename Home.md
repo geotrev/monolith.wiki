@@ -1,6 +1,6 @@
 Monolith is a CSS framework designed to be used for new and existing projects. 
 
-Monolith emphasizes…
+The framework emphasizes…
 
 * Configuration: The framework comes with a configuration file that you can update with your intended brand attributes,
    including colors, typography, grid, forms, and more.
