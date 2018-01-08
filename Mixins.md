@@ -53,7 +53,7 @@ Defaults:
 
 ### Grid
 
-This is the core of Monolith's grid classes generator. It takes a single argument, `$size`, which equates to one of the keywords in your `$breakpoints` map in `_config.scss`.
+This is the core of Monolith's grid classes generator. It takes a single argument, `$size`, which is grabbed from one of the keywords in the `$breakpoints` map in `_config.scss`.
 
 ```sass
 @mixin grid-classes($size) { ... }
@@ -77,7 +77,7 @@ Used in many parts of Monolith, these simply generate various breakpoint `@media
 
 ### Typography
 
-There's one mixin used here to generate responsive behavior for header tags. This mixin takes one argument, a `$size`, which is grabbed from `$type-header-sizes` in `_config.scss`. This mixin depends on having a scss map that matches that exact structure.
+There's one mixin used here to generate responsive behavior for header tags. This mixin takes one argument, a `$size`, which is grabbed from the `$type-header-sizes` map in `_config.scss`. The mixin then leverages `map-deep-get` to retrieve the various styles defined in that configuration.
 
 ```sass
 @mixin header-sizes($size) { ... }
