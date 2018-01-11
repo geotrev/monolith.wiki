@@ -1,6 +1,6 @@
 You’ll rarely ever need to edit Monolith components directly, but if you want to, you can do so in `components/`. For this article, we’ll look at `_config.scss`, which is where all core styling is set up for Monolith.
 
-## Table of Contents
+#### Table of Contents
 Monolith has five core sections, all of which can be included/excluded, in any combination, from your project(s):
 
 1. Global
@@ -9,7 +9,7 @@ Monolith has five core sections, all of which can be included/excluded, in any c
 4. Buttons
 5. Forms
 
-### 1. Global
+##### 1. Global
 
 Global settings for Monolith are pretty self-explanatory. The only thing worth pointing out is if you change any of these values or variable names, be sure to double check that they are still being used appropriately in the rest of your configuration.
 
@@ -52,7 +52,7 @@ $global-border-width: 2px;
 $global-outline: 2px solid $primary-color;
 ```
 
-### 2. Grid
+##### 2. Grid
 
 Monolith comes with a handy flex grid for layouts. It’s nothing fancy – and you can exclude it from your project if you already use one. Otherwise, you have a very wide set of options for naming your grid classes, creating grid widths, grid sections (containers with vertical padding), as well as breakpoints and column spacing.
 
@@ -99,7 +99,7 @@ $column-offset-classes: true;
 $column-order-classes: true;
 ```
 
-### 3. Typography
+##### 3. Typography
 
 Typography can be tough to get right on the web. Here, you’ll have the flexibility to customize the key properties (margin, font-size, etc) on a per-breakpoint scale, as well as give unique stylings to each heading (h1-h6). In addition, you can customize a few other text tags like `mark, `code`, and `p`.
 
@@ -159,7 +159,7 @@ $type-mark-color: $gray200;
 $type-mark-background: status(warning);
 ```
 
-### 4. Buttons
+##### 4. Buttons
 
 ```sass
 $button-sizes: (
@@ -254,7 +254,7 @@ $link-hover: $primary-color;
 $link-active: $link-hover;
 ```
 
-### 5. Forms
+##### 5. Forms
 
 Forms are difficult to get right. To make sure these work across-browser, there are a lot of duplicate styling options you won’t see below. You can (almost 100%) guarantee they look similar on any platform/device!
 
