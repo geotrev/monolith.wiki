@@ -61,7 +61,7 @@ $global-outline: 2px solid $primary-color;
 
 Monolith comes with a handy flex grid for layouts. It’s nothing fancy – and you can exclude it from your project if you already use one. Otherwise, you have a very wide set of options for naming your grid classes, creating grid widths, grid sections (containers with vertical padding), as well as breakpoints and column spacing.
 
-The defaults are:
+Options:
 
 ```sass
 $grid-classes: (
@@ -114,6 +114,8 @@ $column-order-classes: true;
 ### 3. Typography
 
 Typography can be tough to get right on the web. Here, you’ll have the flexibility to customize the key properties (margin, font-size, etc) on a per-breakpoint scale, as well as give unique stylings to each heading (h1-h6). In addition, you can customize a few other text tags like `mark`, `code`, and `p`.
+
+Options:
 
 ```sass
 $type-header-sizes: (
@@ -179,6 +181,10 @@ $type-mark-background: status(warning);
 ```
 
 ### 4. Buttons
+
+There is a lot of flexibility in how you want to configure your buttons. Monolith encourages you to take control of the styles that matter first, and simply add on extras later as a separate stylesheet if you need to. Options here will allow you to change any of the `default`, `:active`, `:hover`, and `:focus` states to your hearts content. Be sure to include those later if you need to add extra styles!
+
+Options:
 
 ```sass
 $button-sizes: (
@@ -279,6 +285,8 @@ $link-active: $link-hover;
 ### 5. Forms
 
 Forms are difficult to get right. To make sure these work across-browser, there are a lot of duplicate styling options you won’t see below. You can (almost 100%) guarantee they look similar on any platform/device!
+
+Options:
 
 ```sass
 // Form tag
