@@ -19,15 +19,15 @@ The defaults are:
 
 ```sass
 $scope: '';
-// ---
+
 $global-space: 16px;
 $global-ease: ease-out 0.2s;
-// ---
+
 $global-font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen-Sans, Ubuntu, Cantarell, "Helvetica Neue", sans-serif !default;
 $global-font-serif: Constantia, "Lucida Bright", Lucidabright, "Lucida Serif", Lucida, "DejaVu Serif", "Bitstream Vera Serif", "Liberation Serif", Georgia, serif;
 $global-monospace: monospace, monospace;
 $global-font-size: 16px;
-// ---
+
 $primary-color: goldenrod;
 $secondary-color: crimson;
 $tertiary-color: teal;
@@ -39,14 +39,14 @@ $gray600: #666;
 $gray800: #888;
 $gray900: #ddd;
 $white: #ffffff;
-// ---
+
 $status-palette: (
   warning: khaki,
   success: green,
   destroy: red,
   notice: steelblue
 );
-// ---
+
 $global-border-radius: 4px;
 $global-border-width: 2px;
 $global-outline: 2px solid $primary-color;
