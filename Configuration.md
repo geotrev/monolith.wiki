@@ -6,8 +6,8 @@ Monolith has five core sections, all of which can be included/excluded, in any c
 1. [Global](#1-Global)
 2. [Grid](#2-Grid)
 3. [Typography](#3-Typography)
-4. [Buttons](#4-Buttons
-5. [Forms](#5-Forms
+4. [Buttons](#4-Buttons)
+5. [Forms](#5-Forms)
 
 ### 1. Global
 
