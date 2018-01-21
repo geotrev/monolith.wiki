@@ -25,7 +25,7 @@ Now you can import `monolith.scss` as if it were any other stylesheet:
 ### Grab the compiled CSS
 You can also add the compiled CSS to your project (much like you would with Bootstrap or Foundation) by downloading it and adding it to your layouts:
 
-[Get CSS](https://raw.githubusercontent.com/geotrev/monolith/master/src/CSS/monolith.css)
+[Get CSS](https://raw.githubusercontent.com/geotrev/monolith/master/src/CSS/monolith-css.zip)
 
 ```html
 <link rel=“stylesheet” href=“path/to/monolith.css” />
