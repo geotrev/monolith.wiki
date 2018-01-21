@@ -1,6 +1,6 @@
 Monolith is a set of configurable components, so the most effective way to use it is to integrate it with your asset pipeline. Monolith can easily sit inside its own folder for you to customize when needed, then you can link to it via your global stylesheets/layouts.
 
-[Download SCSS](https://github.com/geotrev/monolith/tree/master/src/SCSS)
+[Download SCSS](https://github.com/geotrev/monolith/raw/master/src/SCSS/monolith-scss.zip)
 
 Contents:
 ```
