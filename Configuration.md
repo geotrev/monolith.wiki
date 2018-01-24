@@ -64,8 +64,18 @@ There is a lot of flexibility in how you want to configure your buttons. Monolit
 
 ### 5. Forms
 
-Forms are difficult to get right. To make sure these work across-browser, there are a lot of duplicate styling options you won’t see below. You can (almost 100%) guarantee they look similar on any platform/device!
+You can (almost 100%) guarantee your forms will look on any platform/device!
 
-**Options** (modifies form tags and
+**Tags**
+
+* Form
+* Fieldset
+* Legend
+* Inputs: button, text, radio, checkbox
+* Textarea
+
+**Other options**
+
+* Rows & Columns: Define column/radio row and column spacing properties. Wrap inputs with these to create cross-browser compatible flex rows and columns.
 
 Next: [Grid ►](grid)
