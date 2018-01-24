@@ -40,7 +40,6 @@ Monolith comes with a handy flex grid for layouts. It’s nothing fancy – and 
 * Order: Switch `$column-order-classes` to true to include flex ordering modifiers. 
 
 _Note: You'll need to define an order threshold to ensure there is a default order property placed on all column elements. I.e., for `20`, you will end up with all columns having their order set to `20`, but using an order class will override this._
-```
 
 ### 3. Typography
 
