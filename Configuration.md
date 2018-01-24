@@ -13,49 +13,17 @@ Monolith has five core sections, all of which can be included/excluded, in any c
 
 Global settings for Monolith are pretty self-explanatory. The only thing worth pointing out is if you change any of these values or variable names, be sure to double check that they are still being used appropriately in the rest of your configuration.
 
-Note: the other four component sections inherit from global in most cases. You can quickly override this however by simply re-assigning to individual styles. It’s best to be consistent, though, so proceed in that direction with caution. ;)
+In most cases, the other components also inherit from global variables. You can quickly override this however by simply re-assigning to new variables you define in this file. It's ultimately up to you on the degree of consistency you need.
 
-Options:
+**Options**
 
-```sass
-$scope: '';
-```
-```sass
-$global-space: 16px;
-$global-ease: ease-out 0.2s;
-```
-```sass
-$global-font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen-Sans, Ubuntu, Cantarell, "Helvetica Neue", sans-serif !default;
-$global-font-serif: Constantia, "Lucida Bright", Lucidabright, "Lucida Serif", Lucida, "DejaVu Serif", "Bitstream Vera Serif", "Liberation Serif", Georgia, serif;
-$global-monospace: monospace, monospace;
-$global-font-size: 16px;
-```
-```sass
-$primary-color: goldenrod;
-$secondary-color: crimson;
-$tertiary-color: teal;
-$black: #000111;
-$gray100: #111;
-$gray200: #222;
-$gray400: #444;
-$gray600: #666;
-$gray800: #888;
-$gray900: #ddd;
-$white: #ffffff;
-```
-```sass
-$status-palette: (
-  warning: khaki,
-  success: green,
-  destroy: red,
-  notice: steelblue
-);
-```
-```sass
-$global-border-radius: 4px;
-$global-border-width: 2px;
-$global-outline: 2px solid $primary-color;
-```
+* Scope: A parent class you can define which will completely* scope all of monolith's components within
+* Spacing
+* Font
+* Color Palette
+* Borders
+
+*With the exception of global styles, which you can comment out of component imports (`monolith.scss`).
 
 ### 2. Grid
 
