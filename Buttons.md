@@ -65,7 +65,7 @@ Also in `$button-types`, you can find status buttons. By default, there are four
 
 ### Links
 
-In addition to having access to button styling, you can do the same for your links. They also have a `.link` class should you want that option as well.
+In addition to having access to button styling, you can do the same for your links. Then write links like you normally would:
 
 ```html
 <a>Just a link!</a>
