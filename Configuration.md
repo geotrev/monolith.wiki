@@ -64,7 +64,7 @@ There is a lot of flexibility in how you want to configure your buttons. Monolit
 
 ### 5. Forms
 
-You can (almost 100%) guarantee your forms will look on any platform/device!
+You can (almost 100%) guarantee your forms will look right in modern browsers and IE11.
 
 **Tags**
 
