@@ -57,6 +57,6 @@ There are several options for inline text: `small`, `mark`, `pre`, `code`, `em`,
 
 ### Lists
 
-Style basic list attributes like padding, margin, and list-style-type for both `ol and `ul`.
+Style basic list attributes like padding, margin, and list-style-type for both `ol` and `ul`.
 
 Next: [Buttons ►](buttons)
