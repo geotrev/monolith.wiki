@@ -1,7 +1,7 @@
-You’ll rarely ever need to edit Monolith components directly, but if you want to, you can do so in `components/`. For this article, we’ll look at `_config.scss`, which is where all core styling is set up for Monolith. This is merely a starting point; it's expected that you'll add extra configuration, such as variables and maps, to better suit your needs.
+You’ll rarely ever need to edit Monolith components directly, but if you want to, you can do so in `components/`. For this article, we’ll look at `_config.scss`, which is where all core styling is set up for Monolith. This is merely a starting point; it's expected that you'll add extra configuration, such as variables and maps, to better suit your needs, along with your projects main stylesheet to further expand on Monolith's components.
 
 ## Table of Contents
-Monolith has five core sections, all of which can be included/excluded, in any combination, from your project(s):
+Monolith has five core components
 
 1. [Global](#1-global)
 2. [Grid](#2-grid)
